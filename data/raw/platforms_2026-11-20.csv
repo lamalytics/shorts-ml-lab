@@ -1,0 +1,53 @@
+snapshot,platform,video,post_date,status,views,likes,comments,avg_watch_s,pct_viewed,stayed_or_3s,watched_full,notes
+2026-11-20,YouTube,#1 TikTok recommendation,Nov 3,public,141,,0,0:24,56%,11.0% stayed,,21 engaged views
+2026-11-20,YouTube,#2 ChatGPT hallucination,Nov 3,public,2,,0,,,,,
+2026-11-20,YouTube,#8 election call,Nov 4,public,10,,0,,,57.1% stayed,,4 engaged views
+2026-11-20,YouTube,#3 bank bonus,Nov 4,public,0,,0,,,,,
+2026-11-20,YouTube,#4 stock predictors,Nov 5,public,1,,0,,,,,
+2026-11-20,YouTube,#12 Wendys,Nov 6,public,8,,1,,,44.4% stayed,,4 engaged views
+2026-11-20,YouTube,#5 RAM GPU,Nov 8,public,715,,1,0:17,39%,22.8% stayed,,179 engaged views
+2026-11-20,YouTube,#6 Zillow,Nov 10,public,31,,0,,,6.5% stayed,,3 engaged views
+2026-11-20,YouTube,#7 fraud,Nov 11,public,160,,1,0:22,53%,18.6% stayed,,32 engaged views
+2026-11-20,YouTube,#9 Uber,Nov 12,public,28,,1,,,22.7% stayed,,7 engaged views
+2026-11-20,YouTube,#13 Monte Carlo,Nov 15,public,15,,1,,,43.8% stayed,,7 engaged views
+2026-11-20,YouTube,#14 optimizers,Nov 16,public,14,,1,,,35.7% stayed,,5 engaged views
+2026-11-20,YouTube,#15 SwiGLU,Nov 18,public,30,,1,0:20,33%,41.4% stayed,,12 engaged views
+2026-11-20,YouTube,#16 Black Friday,Nov 20,public,0,,1,,,,,
+2026-11-20,YouTube,#17 transformers,Nov 22,scheduled,0,,0,,,,,
+2026-11-20,YouTube,#22 BPE,Nov 23,scheduled,0,,0,,,,,
+2026-11-20,YouTube,#18 quantization,Nov 24,scheduled,0,,0,,,,,
+2026-11-20,YouTube,#19 checkpointing,Nov 25,scheduled,1,,0,,,,,
+2026-11-20,YouTube,#20 Wrapped,Dec 2,scheduled,0,,0,,,,,
+2026-11-20,TikTok,#1 TikTok recommendation,Nov 3,public,107,0,0,2.53,6%,19% at 3s,0.9%,
+2026-11-20,TikTok,#8 election call,Nov 4,public,384,6,0,8.48,20%,39% at 3s,5.9%,
+2026-11-20,TikTok,#2 ChatGPT hallucination,Nov 4,public,168,6,0,5.2,12%,27% at 3s,1.8%,
+2026-11-20,TikTok,#3 bank bonus,Nov 5,public,103,1,0,2.07,5%,14% at 3s,1%,
+2026-11-20,TikTok,#12 Wendys,Nov 6,public,286,5,0,5.36,9%,35% at 3s,1.7%,
+2026-11-20,TikTok,#4 stock predictors,Nov 6,public,225,8,0,5.46,13%,32% at 3s,1.3%,
+2026-11-20,TikTok,#5 RAM GPU,Nov 9,public,274,12,0,5.46,13%,30% at 3s,2.8%,
+2026-11-20,TikTok,#6 Zillow,Nov 10,public,91,1,0,4.69,11%,28% at 3s,1.1%,
+2026-11-20,TikTok,#7 fraud,Nov 11,public,389,7,0,9.12,22%,35% at 3s,6.4%,
+2026-11-20,TikTok,#15 SwiGLU,Nov 18,public,144,3,0,8.37,14%,47% at 3s,2.6%,
+2026-11-20,TikTok,#16 Black Friday,Nov 20,public,7,0,1,,,,,
+2026-11-20,TikTok,#17 transformers,Nov 22,scheduled,0,0,0,,,,,
+2026-11-20,TikTok,#22 BPE,Nov 23,scheduled,0,0,0,,,,,
+2026-11-20,TikTok,#18 quantization,Nov 24,scheduled,0,0,0,,,,,
+2026-11-20,TikTok,#19 checkpointing,Nov 25,scheduled,0,0,0,,,,,
+2026-11-20,TikTok,#20 Wrapped,Dec 2,scheduled,0,0,0,,,,,
+2026-11-20,TikTok,#9 Uber,Nov 12,public,111,1,1,2.37,4%,15% at 3s,0%,
+2026-11-20,TikTok,#13 Monte Carlo,Nov 15,public,326,7,1,9.83,16%,44% at 3s,2.7%,
+2026-11-20,TikTok,#14 optimizers,Nov 16,public,195,3,1,7.15,12%,42% at 3s,2.6%,
+2026-11-20,Instagram,#16 Black Friday,Nov 20,public,4,1,1,5,,,,
+2026-11-20,Instagram,#15 SwiGLU,Nov 18,public,174,2,1,7,,,,
+2026-11-20,Instagram,#14 optimizers,Nov 16,public,219,1,1,13,,,,
+2026-11-20,Instagram,#13 Monte Carlo,Nov 15,public,1479,7,2,16,,,,"#13: 3 follows, 3 saves; 96% men, mostly 25-34"
+2026-11-20,Instagram,#9 Uber,Nov 12,public,198,2,1,5,,,,
+2026-11-20,Instagram,#7 fraud,Nov 11,public,184,1,1,7,,,,
+2026-11-20,Instagram,#6 Zillow,Nov 10,public,139,1,0,5,,,,
+2026-11-20,Instagram,#5 RAM GPU,Nov 8,public,205,3,0,3,,,,
+2026-11-20,Instagram,#4 stock predictors,Nov 6,public,120,1,0,4,,,,
+2026-11-20,Instagram,#12 Wendys,Nov 6,public,129,1,1,6,,,,
+2026-11-20,Instagram,#3 bank bonus,Nov 5,public,114,1,0,8,,,,
+2026-11-20,Instagram,#2 ChatGPT,Nov 4,public,111,1,0,4,,,,
+2026-11-20,Instagram,#8 election,Nov 4,public,251,1,0,9,,,,
+2026-11-20,Instagram,#1 TikTok recommendation,Nov 3,public,208,3,0,6,,,,

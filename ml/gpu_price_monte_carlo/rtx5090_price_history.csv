@@ -1,0 +1,48 @@
+month,series,price_usd,use_in_model,source,note
+2025-01,avg_listed_us,2409.99,no,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)","month-end daily average; 15 days; monthly mean 2209.17; partial month, launch Jan 30, 2025"
+2025-02,avg_listed_us,2727.82,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 28 days; monthly mean 2642.41
+2025-03,avg_listed_us,3252.88,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 3175.51
+2025-04,avg_listed_us,3282.51,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 3243.39
+2025-05,avg_listed_us,3174.76,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 3201.15
+2025-06,avg_listed_us,3024.73,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 3094.79
+2025-07,avg_listed_us,2918.87,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 2963.16
+2025-08,avg_listed_us,2691.37,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 2770.13
+2025-09,avg_listed_us,2700.39,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 2697.79
+2025-10,avg_listed_us,2854.66,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 2783.42
+2025-11,avg_listed_us,2950.49,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 2929.99
+2025-12,avg_listed_us,3032.59,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 2991.91
+2026-01,avg_listed_us,3530.87,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 3229.93
+2026-02,avg_listed_us,3788.41,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 28 days; monthly mean 3688.10
+2026-03,avg_listed_us,3781.63,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 3781.29
+2026-04,avg_listed_us,3821.08,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 3809.68
+2026-05,avg_listed_us,3929.52,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 3878.00
+2026-06,avg_listed_us,4216.22,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 4213.64
+2026-07,avg_listed_us,4407.68,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 4267.53
+2026-08,avg_listed_us,4792.86,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 4618.87
+2026-09,avg_listed_us,4717.49,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 4690.71
+2026-10,avg_listed_us,5246.61,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 31 days; monthly mean 5088.86
+2026-11,avg_listed_us,6477.54,yes,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 30 days; monthly mean 5946.56
+2026-12,avg_listed_us,6615.04,no,"pangoly.com/en/price-trends/vga/rtx-5090 (US, daily average of listed products, read Dec 1, 2026)",month-end daily average; 1 days; monthly mean 6615.04; Dec 1 only
+2026-03,newegg_median_low_new_us,3799,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-04,newegg_median_low_new_us,3699,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-05,newegg_median_low_new_us,3949,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-06,newegg_median_low_new_us,4199,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-07,newegg_median_low_new_us,4099,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-08,newegg_median_low_new_us,4499,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-10,newegg_median_low_new_us,9344,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-11,newegg_median_low_new_us,7849,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-12,newegg_median_low_new_us,6999,no,"bestvaluegpu.com RTX 5090 price history (US, Newegg new, median of lowest daily price per month, read Dec 1, 2026)",cross-check; Sep 2026 and 2025 new prices not listed
+2026-08,newegg_lowest_new_us,4599.99,no,"componentprices.com/gpu/geforce-rtx-5090 (Newegg US, lowest observed new price per day, from Aug 3, 2026, read Dec 1, 2026)",cross-check; lowest daily low in month (Aug 3-12)
+2026-09,newegg_lowest_new_us,4899.99,no,"componentprices.com/gpu/geforce-rtx-5090 (Newegg US, lowest observed new price per day, from Aug 3, 2026, read Dec 1, 2026)",cross-check; lowest daily low; 7 observed dates
+2026-11,newegg_lowest_new_us,6199.99,no,"componentprices.com/gpu/geforce-rtx-5090 (Newegg US, lowest observed new price per day, from Aug 3, 2026, read Dec 1, 2026)",cross-check; lowest daily low (Nov 10-13); Nov 30 = 6499.99
+2026-12,newegg_lowest_new_us,6499.99,no,"componentprices.com/gpu/geforce-rtx-5090 (Newegg US, lowest observed new price per day, from Aug 3, 2026, read Dec 1, 2026)",cross-check; Dec 1
+2025-07,geizhals_lowest_de_eur,2289,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Jul 12-13"
+2025-09,geizhals_lowest_de_eur,2319,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Sep 13-14"
+2025-12,geizhals_lowest_de_eur,2689,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Dec 14"
+2026-03,geizhals_lowest_de_eur,3365,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Mar 15"
+2026-06,geizhals_lowest_de_eur,3999,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Jun 14"
+2026-09,geizhals_lowest_de_eur,5249,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Sep 13"
+2026-10,geizhals_lowest_de_eur,6790,no,"3DCenter via Geizhals, lowest deliverable price in Germany, EUR (quoted on rigflation.com/guides/rtx-5090-price-history, read Dec 1, 2026)","cross-check; EUR, not USD; Oct 17"
+2025-01,spot_check_us,1999,no,"NVIDIA announced US price (rigflation.com; on sale Jan 30, 2025)",MSRP
+2026-11,spot_check_us,6499.99,no,"TweakTown and videocardprices.com, Nov 29, 2026","cheapest in-stock standard card at a major US retailer: Newegg, Gigabyte Gaming OC"
+2026-12,spot_check_us,5800,no,"Pangoly cheapest in stock, Dec 1, 2026","Asus ROG Astral OC at the ASUS store; matches PCPartPicker $5,799.99 on Nov 27 (#43)"

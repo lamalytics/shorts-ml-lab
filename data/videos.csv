@@ -1,0 +1,31 @@
+id,first_posted,status_dec2,topic,topic_type,spoken_hook,hook_pattern,hookscore,frame1_settled,corgi,cta
+1,2026-11-03,posted,TikTok recommendations,how it works,How does TikTok know exactly what you want?,how/why question,,no,no,comment
+2,2026-11-04,posted,ChatGPT hallucinations,how it works,Why does ChatGPT sometimes just make stuff up?,how/why question,,no,no,comment
+8,2026-11-04,posted,calling an election early (confidence intervals),timely,How can news networks call a winner before all the votes are counted?,how/why question,,no,no,comment
+3,2026-11-05,posted,bank sign-up bonus (propensity models),money,Why would a bank pay you $300 just to sign up?,how/why question,,no,no,comment
+4,2026-11-06,posted,AI stock predictors (overfitting),money,"Why do AI stock predictors look perfect, and then fail?",how/why question,,no,no,comment
+12,2026-11-06,posted,store sales vs per-store sales,money,"Wendy's U.S. sales fell 7.6%. Per store, just 3.2%. Why?",surprising number,48,yes,no,comment
+5,2026-11-08,posted,RAM and GPU prices,gear / AI cost,Why did RAM and graphics cards get so expensive?,how/why question,,no,no,comment
+6,2026-11-10,posted,home value estimates (regression),how it works,How does Zillow guess what your house is worth?,how/why question,46,no,no,comment
+7,2026-11-11,posted,99.8% fraud model (class imbalance),money,This fraud model is 99.8% accurate. Why is it useless?,surprising number,44,no,no,comment
+9,2026-11-12,posted,ride surge pricing,money,This $20 Uber ride cost $60 at 6 PM. Why?,price / cost reveal,52,no,no,comment
+13,2026-11-15,posted,retirement Monte Carlo,money,"You retire with $1 million. 136 of 1,000 ran out. Why?",surprising number,59,yes,no,comment
+14,2026-11-16,posted,"optimizers: SGD, momentum, Adam",ML concept,"You're putting blind. 108 strokes, or 34. Which one are you?",status question,59,yes,no,comment
+15,2026-11-18,posted,activation functions (SwiGLU),ML concept,Your chatbot likely uses SwiGLU. It wins by 2%. Why? Nobody's sure.,surprising number,56,yes,no,comment
+16,2026-11-20,posted,Black Friday discounts (anchoring),money,You see 40% off. You really save 4%. Why? One number tells you.,price / cost reveal,59,yes,no,comment
+17,2026-11-22,posted,transformers (self-attention),ML concept,Double your prompt. Your AI does 4x the checks. Why?,surprising number,58,yes,no,comment
+22,2026-11-23,posted,byte pair encoding (tokens),ML concept,"You say ""I love you."" AI counts 4 tokens. Hindi: 40. Why?",surprising number,61,yes,no,comment
+37,2026-11-23,posted,GPUs ranked by price per GB,gear / AI cost,You pay $205 per GB for your GPU's memory. Or $47. Which cards?,price / cost reveal,61,yes,yes,comment
+23,2026-11-24,posted,AI agents and your bank,gear / AI cost,"Your AI agent moves $1,000 by mistake. You lose it, not your bank. Why?",price / cost reveal,71,yes,yes,comment
+19,2026-11-25,posted,activation checkpointing,ML concept,Your AI saves 5x memory tossing 9 of 10 notes. What's the cost?,surprising number,71,yes,yes,comment
+18,2026-11-26,posted,quantization,ML concept,Shrink your AI from 140 gigs to 35. What does it lose?,surprising number,70,yes,no,comment
+21,2026-11-27,posted,mixed precision,ML concept,"You add 1,000 tiny lessons to your AI. Its number never moves. But why?",surprising number,74,yes,yes,comment
+33,2026-11-28,posted,a 1% fee over 30 years,money,"Your 1% fee looks tiny. But over 30 years you lose $198,000. Why?",price / cost reveal,77,yes,no,comment
+30,2026-11-30,posted,mixture of experts,ML concept,Your AI has 8 experts. 6 never touch your token. But why?,surprising number,76,yes,yes,comment
+20,2026-12-02,posted,Spotify Wrapped clustering,timely,"You streamed 30,000 minutes. Wrapped sorted you before you opened it. But how?",surprising number,76,yes,no,comment
+46,2026-12-03,scheduled,RTX 5090 price timeline,gear / AI cost,"Your RTX 5090 costs $1,999. Now it's $6,500. What happened?",then vs now,71,yes,no,comment
+42,2026-12-04,scheduled,can your GPU run DeepSeek V4,gear / AI cost,Can your GPU run DeepSeek V4? You'd need 10 of them. Why?,your gear question,58,yes,yes,comment
+34,2026-12-05,scheduled,dead neurons (ReLU to SwiGLU),ML concept,Up to 40% of your AI's neurons can die. They never learn again. Why?,surprising number,71,yes,yes,comment
+45,2026-12-06,scheduled,long ChatGPT chats,gear / AI cost,Your ChatGPT chat forgets message 1. After how many? Guess.,guess the answer,54,yes,no,share
+43,2026-12-07,scheduled,local AI vs ChatGPT cost,gear / AI cost,Your $900 GPU vs ChatGPT's $20 a month. Which is cheaper?,X vs Y,58,yes,no,comment
+44,2026-12-09,scheduled,a CNN reads your handwriting,ML concept,Your handwritten 7 is 784 numbers. How does an AI model read it?,number + how question,58,yes,no,comment

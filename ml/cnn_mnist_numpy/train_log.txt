@@ -1,0 +1,9 @@
+params 9098
+epoch 1: test accuracy 97.55% (8s)
+epoch 2: test accuracy 98.30% (17s)
+epoch 3: test accuracy 98.50% (25s)
+epoch 4: test accuracy 98.55% (34s)
+epoch 5: test accuracy 98.71% (42s)
+epoch 6: test accuracy 98.71% (51s)
+epoch 7: test accuracy 98.74% (59s)
+epoch 8: test accuracy 98.80% (68s)

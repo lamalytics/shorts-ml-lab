@@ -18,7 +18,9 @@ One creator records the voice. AI agents, one per step, write the script drafts,
 - The reviewer labels every video by format (can your GPU run X, gear price, ranking per dollar, X vs Y, AI cost, money outcome, concept) and reruns a scoreboard of median views by format.
 - It writes entries to a learnings file: a hint (1-2 videos), a pattern (3+ videos on different topics), or retired when new data breaks it. The creator alone turns a pattern into a rule.
 - The engager logs viewer questions there too.
-- The researcher reads the learnings first and cites an entry in every pitch. Each video gets a predicted rank before posting, and the reviewer checks it.
+- The researcher reads the learnings first and cites an entry in every pitch.
+- The reviewer also keeps script notes: where viewers left, the line playing there, which hooks, re-hooks and calls to action held. The scriptwriter reads them before every script and lists the notes it applied.
+- The creator approves every script in person. The script file carries an approval line, and the animation, voice and posting agents stop until it reads approved. Each video gets a predicted rank before posting, and the reviewer checks it.
 
 ## Rules every video follows
 

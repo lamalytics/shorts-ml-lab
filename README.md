@@ -44,7 +44,7 @@ More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysi
 
 ## The agentic pipeline
 
-Seven AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Agents can't post, reply or change an account. The creator records the voice, approves each gate and uploads.
+Seven AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Agents can't post, reply or change an account. The creator records the voice, approves each gate and uploads. Every script needs the creator's own approval before animation or any later step starts; the downstream agents check for it and stop without it.
 
 ```mermaid
 flowchart LR
@@ -59,6 +59,7 @@ flowchart LR
   U --> G[engager]
   U --> X[reviewer]
   X -->|learnings| R
+  X -->|script notes| S
   G -->|viewer questions| R
 ```
 
@@ -72,7 +73,7 @@ flowchart LR
 | engager | comments | a reply queue: drafted answers, hearts, the comment to pin, spam to delete |
 | reviewer | numbers after 48 h | metrics tables, the single biggest leak, one change, updated learnings |
 
-**The feedback loop.** The reviewer keeps a learnings file. It holds a scoreboard of views by format and entries marked hint, pattern or retired. The engager adds viewer questions to it. The researcher reads it before pitching. Only the creator can promote a pattern to a rule. Two jobs run on a timer: the 48-hour review every day and a release watch twice a week.
+**The feedback loop.** The reviewer keeps a learnings file. It holds a scoreboard of views by format and entries marked hint, pattern or retired. The engager adds viewer questions to it. The researcher reads it before pitching. The reviewer also writes script notes (the second where viewers left, the line playing there, which hooks and calls to action held), and the scriptwriter reads them before every script and names the notes it applied. Only the creator can promote a pattern to a rule. Two jobs run on a timer: the 48-hour review every day and a release watch twice a week.
 
 Step-by-step details: [`pipeline/PIPELINE.md`](pipeline/PIPELINE.md).
 

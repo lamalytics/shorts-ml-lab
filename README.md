@@ -42,6 +42,40 @@ Small channel, small samples. Read every chart as a hint.
 
 More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysis.ipynb).
 
+## The agentic pipeline
+
+Seven AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Agents can't post, reply or change an account. The creator records the voice, approves each gate and uploads.
+
+```mermaid
+flowchart LR
+  R[researcher] -->|pitches| P{creator picks}
+  P --> S[scriptwriter]
+  S -->|script| A{creator approves}
+  A --> N[animator]
+  N -->|silent video| V((creator records))
+  V --> E[vo-editor]
+  E -->|finals| W[post-writer]
+  W -->|post copy| U((creator posts))
+  U --> G[engager]
+  U --> X[reviewer]
+  X -->|learnings| R
+  G -->|viewer questions| R
+```
+
+| Agent | Step | Hands off |
+|---|---|---|
+| researcher | new releases, search demand, outlier Shorts | monthly idea sheet rows and one-line pitches, each citing a learning |
+| scriptwriter | script and tests | 5 scored hooks, voiceover table, shot list with 3 frame-1 options, SRT captions, fact check |
+| animator | animation in code | silent 60 s video, poster, contact sheet, TikTok cut |
+| vo-editor | voice sync and edit | the creator's take cut at its pauses, the 60 s final, the TikTok cut, captions, words to listen to |
+| post-writer | packaging | 10 linted titles, descriptions, hashtags, pinned comment, a predicted rank, a schedule |
+| engager | comments | a reply queue: drafted answers, hearts, the comment to pin, spam to delete |
+| reviewer | numbers after 48 h | metrics tables, the single biggest leak, one change, updated learnings |
+
+**The feedback loop.** The reviewer keeps a learnings file. It holds a scoreboard of views by format and entries marked hint, pattern or retired. The engager adds viewer questions to it. The researcher reads it before pitching. Only the creator can promote a pattern to a rule. Two jobs run on a timer: the 48-hour review every day and a release watch twice a week.
+
+Step-by-step details: [`pipeline/PIPELINE.md`](pipeline/PIPELINE.md).
+
 ## What's in the repo
 
 ```
@@ -55,7 +89,7 @@ analysis/
   make_charts.py          rebuilds every chart in analysis/charts/
   analysis.ipynb          the same analysis with notes
 ml/                       the code behind the videos' numbers (6 demos)
-pipeline/PIPELINE.md      how one Short gets made, from topic to review
+pipeline/PIPELINE.md      how one Short gets made, from topic to review, and which agent does each step
 pipeline/tools/yt-agent/  vendored hook and title linters (MIT)
 media/posters/            frame 1 of each posted video (the thumbnail)
 media/contact_sheets/     a grid of frames from a few videos

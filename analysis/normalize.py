@@ -4,6 +4,8 @@ Run from the repo root:  python3 analysis/normalize.py
 Writes data/snapshots/metrics_long.csv with columns:
   snapshot, platform, video_id, metric, value
 video_id is the video number (int) or "channel" for channel totals.
+Also writes data/snapshots/retention_long.csv (snapshot, platform, video_id,
+second, pct_remaining) from data/raw/retention_*.csv.
 """
 import re
 from pathlib import Path
@@ -104,9 +106,27 @@ for r in d.itertuples():
         add(r.snapshot, plat, v, m, num(getattr(r, m)))
     add(r.snapshot, plat, v, "avg_play_s", num(r.avg_play_s))
 
+# Dec 10 and Dec 15: already one long schema (snapshot, platform, video, metric, value)
+PLATFORM = {"youtube": "YouTube", "tiktok": "TikTok", "instagram": "Instagram"}
+for f in sorted(RAW.glob("metrics_*.csv")):
+    d = pd.read_csv(f)
+    for r in d.itertuples():
+        add(r.snapshot, PLATFORM[r.platform], int(r.video), r.metric, float(r.value))
+
 out = pd.DataFrame(rows, columns=["snapshot", "platform", "video_id", "metric", "value"])
 # a carousel and a reel can share a video number; keep the max for repeated carousel rows
 out = out.groupby(["snapshot", "platform", "video_id", "metric"], as_index=False)["value"].max()
 (ROOT / "data" / "snapshots").mkdir(parents=True, exist_ok=True)
 out.to_csv(ROOT / "data" / "snapshots" / "metrics_long.csv", index=False)
 print(len(out), "rows ->", ROOT.name + "/data/snapshots/metrics_long.csv")
+
+# Retention curves (Dec 15 onward): percent of viewers left at each second
+curves = []
+for f in sorted(RAW.glob("retention_*.csv")):
+    d = pd.read_csv(f)
+    d["platform"] = d.platform.map(PLATFORM)
+    curves.append(d.rename(columns={"video": "video_id"}))
+if curves:
+    ret = pd.concat(curves).sort_values(["snapshot", "platform", "video_id", "second"])
+    ret.to_csv(ROOT / "data" / "snapshots" / "retention_long.csv", index=False)
+    print(len(ret), "rows ->", ROOT.name + "/data/snapshots/retention_long.csv")

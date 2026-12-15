@@ -10,35 +10,35 @@ The channel also runs as a set of experiments. Each rule we follow now (settle f
 
 | | |
 |---|---|
-| Shorts | 30 in the catalog: 24 posted by Dec 2, 6 more scheduled Dec 3 to Dec 9, 2026 |
+| Shorts | 31 in the catalog: 24 posted by Dec 2, 6 more scheduled Dec 3 to Dec 9, 1 posted Dec 13, 2026 |
 | Platforms | YouTube Shorts, TikTok, Instagram Reels (same video on all three) |
 | Goal | YouTube first: grow toward the YouTube Partner Program |
-| Views at the Dec 2 snapshot | YouTube 1,924, TikTok 4,601, Instagram 4,761 |
-| Snapshots | Nov 20, Nov 27, Dec 2 (Dec 9 to come) |
+| Views at the Dec 15 snapshot | YouTube 4,290, TikTok 6,579, Instagram 6,956 |
+| Snapshots | Nov 20, Nov 27, Dec 2, Dec 10, Dec 15 (per-second retention curves from Dec 15) |
 
 Small channel, small samples. Read every chart as a hint.
 
 ## What we found
 
-**1. A number that sounds wrong holds viewers.** Hooks that open on a surprising number held TikTok viewers for a median 7.6 s. Hooks that open on a price list held 3.7 s, and "how does X work?" questions held 5.2 s.
+**1. A number that sounds wrong holds viewers.** Hooks that open on a surprising number held TikTok viewers for a median 7.1 s. Hooks that open on a price list held 3.7 s, and "how does X work?" questions held 5.2 s.
 
 ![TikTok watch time by hook pattern](analysis/charts/tiktok_watch_by_hook.png)
 
-**2. A settled first frame keeps more people at 3 s.** Videos #1 to #9 opened on a headline still writing itself. From #12 on, frame 1 shows the full headline and the key number. The median share of TikTok viewers still watching at 3 s went from 28% (n=9) to 43% (n=4).
+**2. A settled first frame keeps more people at 3 s.** Videos #1 to #9 opened on a headline still writing itself. From #12 on, frame 1 shows the full headline and the key number. The median share of TikTok viewers still watching at 3 s went from 28% (n=9) to 42% (n=11).
 
 ![3-second hold, frame 1 test](analysis/charts/frame1_hold_3s.png)
 
-**3. On YouTube, people stay. They just aren't shown the video.** Recent Shorts keep 33% to 67% of viewers past the swipe, yet most get under 100 views. The exception is a GPU price ranking that matched what people type: 53% of its YouTube views came from search.
+**3. On YouTube, people stay. They just aren't shown the video.** Recent Shorts keep 33% to 64% of viewers past the swipe, yet 24 of 31 videos have under 100 views. A GPU price ranking that matched what people type got 56% of its YouTube views from search. The newest hit, a 16 GB GPU video with 1,643 views, got 20% from search.
 
 ![YouTube stayed-to-watch vs views](analysis/charts/youtube_stay_vs_views.png)
 
-**4. Mascots didn't help.** Seven videos starred two cartoon dogs. On TikTok, the ML videos with the dogs held a median 6.0 s against 7.6 s for the same kind of video without them. Across all seven dog videos the median was 4.7 s. We paused the mascots.
+**4. Mascots didn't help.** Seven videos starred two cartoon dogs. On TikTok, the ML videos with the dogs held a median 4.8 s (n=4) against 8.2 s (n=6) for the same kind of video without them. Across all seven dog videos the median was 4.0 s. We paused the mascots.
 
 ![Corgi mascots vs the generic look](analysis/charts/corgi_vs_generic.png)
 
 **5. Instagram carousels reached almost no one.** Six carousel recaps reached 1 to 3 accounts each. The reels they recapped reached 50 to 1,346. We stopped the carousel test.
 
-**6. Views are mostly replays.** The best YouTube Short has 716 views from 172 people, about 4 views per viewer. A 60-second loop counts every pass.
+**6. Views are mostly replays.** The older best YouTube Short has 717 views from 173 people, about 4 views per viewer. The newest hit has 1,643 views from 909 people, 1.8 each. A 60-second loop counts every pass.
 
 More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysis.ipynb).
 
@@ -88,10 +88,11 @@ Step-by-step details: [`pipeline/PIPELINE.md`](pipeline/PIPELINE.md).
 data/
   videos.csv              one row per posted video: topic, spoken hook, hook pattern, hookscore, test flags
   snapshots/metrics_long.csv   every metric from every snapshot in one long table
+  snapshots/retention_long.csv per-second TikTok and YouTube retention curves (Dec 15)
   raw/                    the snapshot files as recorded, one schema each
 experiments/EXPERIMENTS.md     one card per test: hypothesis, change, metric, result, decision
 analysis/
-  normalize.py            raw snapshots -> metrics_long.csv
+  normalize.py            raw snapshots -> metrics_long.csv and retention_long.csv
   make_charts.py          rebuilds every chart in analysis/charts/
   analysis.ipynb          the same analysis with notes
 ml/                       the code behind the videos' numbers (6 demos)

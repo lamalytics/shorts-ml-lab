@@ -59,8 +59,10 @@ def strip(ax, groups, highlight=None):
 
 # 1. TikTok average watch time by hook pattern
 w = latest("TikTok", "avg_watch_s").rename("avg_watch_s").to_frame().join(videos.set_index("id"))
-order = w.groupby("hook_pattern").avg_watch_s.median().sort_values(ascending=False).index
-groups = [(g, w[w.hook_pattern == g].avg_watch_s) for g in order]
+counts = w.groupby("hook_pattern").avg_watch_s.count()
+w1 = w[w.hook_pattern.isin(counts[counts >= 3].index)]  # patterns with 3+ videos only
+order = w1.groupby("hook_pattern").avg_watch_s.median().sort_values(ascending=False).index
+groups = [(g, w1[w1.hook_pattern == g].avg_watch_s) for g in order]
 fig, ax = plt.subplots(figsize=(10, 5.5))
 strip(ax, groups, highlight=order[0])
 ax.set_ylabel("TikTok average watch time (s)")
@@ -76,7 +78,7 @@ fig, ax = plt.subplots(figsize=(10, 5.5))
 for v, r in y.iterrows():
     hot = search.get(v, 0) >= 50
     ax.scatter(r.stayed, r.views, s=90, color=CORAL if hot else SAND, edgecolor=INK, lw=1.2, zorder=3)
-    ax.annotate(f"#{v}" + (" (53% from search)" if hot else ""), (r.stayed, r.views),
+    ax.annotate(f"#{v}" + (f" ({search[v]:.0f}% from search)" if hot and r.views >= 100 else ""), (r.stayed, r.views),
                 xytext=(7, -3), textcoords="offset points", fontsize=9)
 ax.set_yscale("log")
 ax.set_xlabel("YouTube 'stayed to watch' (%)")
@@ -131,3 +133,19 @@ for ax, col, lab in [(axes[0], "avg_watch_s", "TikTok avg watch (s)"), (axes[1],
     ax.set_xlabel(lab + ", median")
 axes[0].set_title("Topic type, median per platform")
 save(fig, "topic_type_medians.png")
+
+# 7. TikTok retention curves (Dec 15 snapshot): hooks about the viewer's own gear vs price-led hooks
+ret = pd.read_csv(ROOT / "data" / "snapshots" / "retention_long.csv")
+ret = ret[(ret.platform == "TikTok") & (ret.snapshot == "2026-12-15")]
+yours, price = [47, 43, 44, 45, 42], [46, 5, 37]  # grouped by what the spoken hook opens on
+fig, ax = plt.subplots(figsize=(10, 5.5))
+for v, g in ret.groupby("video_id"):
+    g = g[g.second <= 20]
+    mine = v in yours
+    ax.plot(g.second, g.pct_remaining, color=CORAL if mine else TAUPE, lw=2.5 if mine else 2, zorder=3 if mine else 2)
+    end = g.iloc[-1]
+    ax.annotate(f"#{v}", (end.second, end.pct_remaining), xytext=(5, -3), textcoords="offset points", fontsize=9)
+ax.set_xlabel("Seconds into the TikTok cut")
+ax.set_ylabel("Viewers left (%)")
+ax.set_title("TikTok, first 20 s: your-gear hooks (coral) vs price-led (taupe)")
+save(fig, "tiktok_retention_by_hook.png")

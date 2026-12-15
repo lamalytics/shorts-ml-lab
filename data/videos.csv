@@ -29,3 +29,4 @@ id,first_posted,status_dec2,topic,topic_type,spoken_hook,hook_pattern,hookscore,
 45,2026-12-06,scheduled,long ChatGPT chats,gear / AI cost,Your ChatGPT chat forgets message 1. After how many? Guess.,guess the answer,54,yes,no,share
 43,2026-12-07,scheduled,local AI vs ChatGPT cost,gear / AI cost,Your $900 GPU vs ChatGPT's $20 a month. Which is cheaper?,X vs Y,58,yes,no,comment
 44,2026-12-09,scheduled,a CNN reads your handwriting,ML concept,Your handwritten 7 is 784 numbers. How does an AI model read it?,number + how question,58,yes,no,comment
+47,2026-12-13,after,Qwen 4 on a 16 GB GPU,gear / AI cost,Your 16 GB GPU can run Qwen 4. It's 37 GB. How?,your gear question,59,yes,no,share

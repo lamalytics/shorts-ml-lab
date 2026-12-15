@@ -60,6 +60,8 @@ flowchart LR
   U --> X[reviewer]
   X --> Y[analyst]
   Y -->|scoreboard, test readouts| X
+  Y -->|readout: for ideas| R
+  Y -->|readout: for scripts| S
   X -->|learnings| R
   X -->|script notes| S
   G -->|viewer questions| R

@@ -21,6 +21,7 @@ One creator records the voice. AI agents, one per step, write the script drafts,
 - The engager logs viewer questions there too.
 - The researcher reads the learnings first and cites an entry in every pitch.
 - The reviewer also keeps script notes: where viewers left, the line playing there, which hooks, re-hooks and calls to action held. The scriptwriter reads them before every script and lists the notes it applied.
+- The analyst writes a readout after every run: format trends, search share and prediction bias for the researcher; retention checkpoints by hook type, re-hook and call-to-action drops and test results for the scriptwriter. Each number carries its sample size.
 - The creator approves every script in person. The script file carries an approval line, and the animation, voice and posting agents stop until it reads approved. Each video gets a predicted rank before posting, and the reviewer checks it.
 
 ## Rules every video follows

@@ -7,3 +7,4 @@ ml/cnn_mnist_numpy/export.json
 ml/optimizers_blind_golfers/paths.json
 ml/gpu_price_monte_carlo/rtx5090_forecast_*
 ml/gpu_price_monte_carlo/rtx5090_fan_chart_9x16.png
+.claude/

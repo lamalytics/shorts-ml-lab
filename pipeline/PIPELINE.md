@@ -11,6 +11,7 @@ One creator records the voice. AI agents, one per step, write the script drafts,
 | 5. Cut | vo-editor | the voiced video | a 60 s version and a 44 to 54 s TikTok version from the same take | loop check: first frame vs last frame |
 | 6. Post | post-writer | the final video | title linted with `title.py`, captions, 5 TikTok hashtags (broad first), 3 YouTube hashtags, a pinned comment | the creator uploads and schedules |
 | 7. Review | reviewer | platform numbers after 48 h | a snapshot CSV, the single biggest leak, one change for the next script | rules change only with 3+ videos of evidence |
+| 7b. Analysis | analyst | the reviewer's new rows | checked tables, the format scoreboard, retention checkpoints, prediction accuracy, test readouts, refreshed charts | no test gets called under 3 videos a group |
 | 8. Comments | engager | new comments on every platform | a reply queue with fact-checked drafts, hearts, the pin, spam to delete | the creator replies |
 
 ## The feedback loop

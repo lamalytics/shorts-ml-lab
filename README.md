@@ -44,7 +44,7 @@ More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysi
 
 ## The agentic pipeline
 
-Seven AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Agents can't post, reply or change an account. The creator records the voice, approves each gate and uploads. Every script needs the creator's own approval before animation or any later step starts; the downstream agents check for it and stop without it.
+Eight AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Agents can't post, reply or change an account. The creator records the voice, approves each gate and uploads. Every script needs the creator's own approval before animation or any later step starts; the downstream agents check for it and stop without it.
 
 ```mermaid
 flowchart LR
@@ -58,6 +58,8 @@ flowchart LR
   W -->|post copy| U((creator posts))
   U --> G[engager]
   U --> X[reviewer]
+  X --> Y[analyst]
+  Y -->|scoreboard, test readouts| X
   X -->|learnings| R
   X -->|script notes| S
   G -->|viewer questions| R
@@ -70,6 +72,7 @@ flowchart LR
 | animator | animation in code | silent 60 s video, poster, contact sheet, TikTok cut |
 | vo-editor | voice sync and edit | the creator's take cut at its pauses, the 60 s final, the TikTok cut, captions, words to listen to |
 | post-writer | packaging | 10 linted titles, descriptions, hashtags, pinned comment, a predicted rank, a schedule |
+| analyst | the numbers after each review | validated tables, the format scoreboard, retention checkpoints, prediction accuracy, test readouts with sample sizes, and this repo's charts and notebook |
 | engager | comments | a reply queue: drafted answers, hearts, the comment to pin, spam to delete |
 | reviewer | numbers after 48 h | metrics tables, the single biggest leak, one change, updated learnings |
 

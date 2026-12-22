@@ -1,6 +1,6 @@
 # How one Short gets made
 
-One creator records the voice. AI agents, one per step, write the script drafts, build the animation in code, cut the platform versions, draft comment replies and read the numbers back. Every step ends at a human checkpoint, and no agent posts or replies.
+One creator records the voice. AI agents, one per step, write the script drafts, build the animation in code, cut the platform versions, draft comment replies and read the numbers back. Every step ends at a human checkpoint, and nothing goes live without the creator's approval.
 
 | Step | Agent | In | Out | Checkpoint |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ One creator records the voice. AI agents, one per step, write the script drafts,
 | 7. Review | reviewer | platform numbers after 48 h | a snapshot CSV, the single biggest leak, one change for the next script | rules change only with 3+ videos of evidence |
 | 7b. Analysis | analyst | the reviewer's new rows | checked tables, the format scoreboard, retention checkpoints, prediction accuracy, test readouts, refreshed charts | no test gets called under 3 videos a group |
 | 8. Comments | engager | new comments on every platform | a reply queue with fact-checked drafts, hearts, the pin, spam to delete | the creator replies |
+| 9. Publish (drafted, not yet tested) | publisher | the post copy, the final video, approved replies | filled upload forms, stopped before the live button | the creator approves each item before it goes live |
 
 ## The feedback loop
 

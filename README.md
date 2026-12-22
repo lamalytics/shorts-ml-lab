@@ -44,7 +44,7 @@ More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysi
 
 ## The agentic pipeline
 
-Nine AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Nothing goes live without the creator's approval, and agents don't change account settings. A publisher agent, drafted and not yet tested, fills upload forms and waits for that approval. The creator records the voice, approves each gate and uploads (until the publisher agent passes its test). Every script needs the creator's own approval before animation or any later step starts; the downstream agents check for it and stop without it.
+Eight AI agents make and review each Short. A main session acts as the producer: it calls one agent per step, checks the files that agent wrote, and takes every decision to the creator. Nothing goes live without the creator's approval, and agents don't change account settings. A publisher agent, drafted and not yet tested, fills upload forms and waits for that approval. The creator records the voice, approves each gate and uploads (until the publisher agent passes its test). Every script needs the creator's own approval before animation or any later step starts; the downstream agents check for it and stop without it.
 
 ```mermaid
 flowchart LR
@@ -56,7 +56,7 @@ flowchart LR
   V --> E[vo-editor]
   E -->|finals| W[post-writer]
   W -->|post copy| U((creator posts))
-  U --> G[engager]
+  U --> G[publisher]
   U --> X[reviewer]
   X --> Y[analyst]
   Y -->|scoreboard, test readouts| X
@@ -75,11 +75,10 @@ flowchart LR
 | vo-editor | voice sync and edit | the creator's take cut at its pauses, the 60 s final, the TikTok cut, captions, words to listen to |
 | post-writer | packaging | 10 linted titles, descriptions, hashtags, pinned comment, a predicted rank, a schedule |
 | analyst | the numbers after each review | validated tables, the format scoreboard, retention checkpoints, prediction accuracy, test readouts with sample sizes, and this repo's charts and notebook |
-| engager | comments | a reply queue: drafted answers, hearts, the comment to pin, spam to delete |
 | reviewer | numbers after 48 h | metrics tables, the single biggest leak, one change, updated learnings |
-| publisher (drafted, not yet tested) | upload and schedule | filled forms stopped before the live button; goes live only after the creator approves |
+| publisher (drafted, not yet tested) | comments, upload and schedule | a reply queue and filled upload forms; goes live only after the creator approves |
 
-**The feedback loop.** The reviewer keeps a learnings file. It holds a scoreboard of views by format and entries marked hint, pattern or retired. The engager adds viewer questions to it. The researcher reads it before pitching. The reviewer also writes script notes (the second where viewers left, the line playing there, which hooks and calls to action held), and the scriptwriter reads them before every script and names the notes it applied. Only the creator can promote a pattern to a rule. Two jobs run on a timer: the 48-hour review 3 times a week and a release watch twice a week.
+**The feedback loop.** The reviewer keeps a learnings file. It holds a scoreboard of views by format and entries marked hint, pattern or retired. The publisher adds viewer questions to it. The researcher reads it before pitching. The reviewer also writes script notes (the second where viewers left, the line playing there, which hooks and calls to action held), and the scriptwriter reads them before every script and names the notes it applied. Only the creator can promote a pattern to a rule. Two jobs run on a timer: the 48-hour review 3 times a week and a release watch twice a week.
 
 Step-by-step details: [`pipeline/PIPELINE.md`](pipeline/PIPELINE.md).
 

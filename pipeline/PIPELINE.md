@@ -12,14 +12,13 @@ One creator records the voice. AI agents, one per step, write the script drafts,
 | 6. Post | post-writer | the final video | title linted with `title.py`, captions, 5 TikTok hashtags (broad first), 3 YouTube hashtags, a pinned comment | the creator uploads and schedules |
 | 7. Review | reviewer | platform numbers after 48 h | a snapshot CSV, the single biggest leak, one change for the next script | rules change only with 3+ videos of evidence |
 | 7b. Analysis | analyst | the reviewer's new rows | checked tables, the format scoreboard, retention checkpoints, prediction accuracy, test readouts, refreshed charts | no test gets called under 3 videos a group |
-| 8. Comments | engager | new comments on every platform | a reply queue with fact-checked drafts, hearts, the pin, spam to delete | the creator replies |
-| 9. Publish (drafted, not yet tested) | publisher | the post copy, the final video, approved replies | filled upload forms, stopped before the live button | the creator approves each item before it goes live |
+| 8. Publish and comments (drafted, not yet tested) | publisher | the post copy, the final video, new comments | a reply queue with fact-checked drafts; filled upload forms stopped before the live button | the creator approves each item before it goes live |
 
 ## The feedback loop
 
 - The reviewer labels every video by format (can your GPU run X, gear price, ranking per dollar, X vs Y, AI cost, money outcome, concept) and reruns a scoreboard of median views by format.
 - It writes entries to a learnings file: a hint (1-2 videos), a pattern (3+ videos on different topics), or retired when new data breaks it. The creator alone turns a pattern into a rule.
-- The engager logs viewer questions there too.
+- The publisher logs viewer questions there too.
 - The researcher reads the learnings first and cites an entry in every pitch.
 - The reviewer also keeps script notes: where viewers left, the line playing there, which hooks, re-hooks and calls to action held. The scriptwriter reads them before every script and lists the notes it applied.
 - The analyst writes a readout after every run: format trends, search share and prediction bias for the researcher; retention checkpoints by hook type, re-hook and call-to-action drops and test results for the scriptwriter. Each number carries its sample size.

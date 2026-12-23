@@ -13,7 +13,7 @@ The channel also runs as a set of experiments. Each rule we follow now (settle f
 | Shorts | 35 in the catalog: 24 posted by Dec 2, 6 more scheduled Dec 3 to Dec 9, 5 posted Dec 13 to Dec 22, 2026 |
 | Platforms | YouTube Shorts, TikTok, Instagram Reels (same video on all three) |
 | Goal | YouTube first: grow toward the YouTube Partner Program |
-| Views at the latest read | YouTube 8,277, Instagram 9,432 and TikTok 8,404 (Dec 23) |
+| Views at the latest read | YouTube 8,277, Instagram 9,432 and TikTok 8,405 (Dec 23) |
 | Snapshots | Nov 20, Nov 27, Dec 2, Dec 10, Dec 15, Dec 16, Dec 18, Dec 20, Dec 23 (per-second retention curves from Dec 15) |
 
 Small channel, small samples. Read every chart as a hint.

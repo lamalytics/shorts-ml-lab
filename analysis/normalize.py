@@ -114,6 +114,11 @@ for f in sorted(RAW.glob("metrics_*.csv")):
         add(r.snapshot, PLATFORM[r.platform], int(r.video), r.metric, float(r.value))
 
 out = pd.DataFrame(rows, columns=["snapshot", "platform", "video_id", "metric", "value"])
+# "48 hour views" reads that counted the last 48 hours instead of the first 48: drop them.
+# The raw files keep the numbers as recorded. Nov 27 is suspect for the same reason.
+bad_48h = (out.metric == "views_first_48h") & (
+    (out.snapshot == "2026-11-27") | ((out.snapshot == "2026-12-20") & (out.video_id == 49)))
+out = out[~bad_48h]
 # a carousel and a reel can share a video number; keep the max for repeated carousel rows
 out = out.groupby(["snapshot", "platform", "video_id", "metric"], as_index=False)["value"].max()
 (ROOT / "data" / "snapshots").mkdir(parents=True, exist_ok=True)

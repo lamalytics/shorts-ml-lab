@@ -10,11 +10,11 @@ The channel also runs as a set of experiments. Each rule we follow now (settle f
 
 | | |
 |---|---|
-| Shorts | 35 in the catalog: 24 posted by Dec 2, 6 more scheduled Dec 3 to Dec 9, 5 posted Dec 13 to Dec 22, 2026 |
+| Shorts | 36 in the catalog: 24 posted by Dec 2, 6 more scheduled Dec 3 to Dec 9, 6 posted Dec 13 to Dec 24, 2026 |
 | Platforms | YouTube Shorts, TikTok, Instagram Reels (same video on all three) |
 | Goal | YouTube first: grow toward the YouTube Partner Program |
-| Views at the latest read | YouTube 8,277, Instagram 9,432 and TikTok 8,405 (Dec 23) |
-| Snapshots | Nov 20, Nov 27, Dec 2, Dec 10, Dec 15, Dec 16, Dec 18, Dec 20, Dec 23 (per-second retention curves from Dec 15) |
+| Views at the latest read | YouTube 11,122, Instagram 10,886 and TikTok 8,849 (Dec 25) |
+| Snapshots | Nov 20, Nov 27, Dec 2, Dec 10, Dec 15, Dec 16, Dec 18, Dec 20, Dec 23, Dec 25 (per-second retention curves from Dec 15) |
 
 Small channel, small samples. Read every chart as a hint.
 
@@ -28,7 +28,7 @@ Small channel, small samples. Read every chart as a hint.
 
 ![3-second hold, frame 1 test](analysis/charts/frame1_hold_3s.png)
 
-**3. On YouTube, people stay. They just aren't shown the video.** Recent Shorts keep 33% to 74% of viewers past the swipe, yet 24 of 35 videos have under 100 views. A GPU price ranking that matched what people type got 56% of its YouTube views from search. A 16 GB GPU video with 1,799 views got 21% from search. Its follow-up reached 2,147 views, half from search. The newest hit, another 16 GB GPU video, reached 873 views with 59% from search.
+**3. On YouTube, people stay. They just aren't shown the video.** Recent Shorts keep 33% to 77% of viewers past the swipe, yet 23 of 36 videos have under 100 views. A GPU price ranking that matched what people type got 56% of its YouTube views from search. A 16 GB GPU video with 1,810 views got 22% from search. Its follow-up reached 2,330 views, and search brought half of its first 1,396. Another 16 GB GPU video reached 924 views with 42% from search. A Mac mini cluster vs GPU video reached 1,984 views in about a day and a half with 2% from search.
 
 ![YouTube stayed-to-watch vs views](analysis/charts/youtube_stay_vs_views.png)
 
@@ -38,7 +38,7 @@ Small channel, small samples. Read every chart as a hint.
 
 **5. Instagram carousels reached almost no one.** Six carousel recaps reached 1 to 3 accounts each. The reels they recapped reached 50 to 1,346. We stopped the carousel test.
 
-**6. Views are mostly replays.** The older best YouTube Short has 717 views from 173 people, about 4 views per viewer. The newest hit has 873 views from 401 people, 2.2 each. A 60-second loop counts every pass.
+**6. Views are mostly replays.** The older best YouTube Short has 717 views from 173 people, about 4 views per viewer. The Mac mini cluster video has 1,984 views from 997 people, 2.0 each. A 60-second loop counts every pass.
 
 More charts and the full reasoning: [`analysis/analysis.ipynb`](analysis/analysis.ipynb).
 

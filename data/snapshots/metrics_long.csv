@@ -1920,11 +1920,17 @@ snapshot,platform,video_id,metric,value
 2026-12-27,TikTok,50,saves,4.0
 2026-12-27,TikTok,50,shares,0.0
 2026-12-27,TikTok,50,views,391.0
+2026-12-27,TikTok,51,avg_watch_s,11.3
 2026-12-27,TikTok,51,comments,0.0
+2026-12-27,TikTok,51,follows,0.0
+2026-12-27,TikTok,51,hold_3s_pct,53.0
 2026-12-27,TikTok,51,likes,28.0
 2026-12-27,TikTok,51,saves,0.0
+2026-12-27,TikTok,51,search_share_pct,1.5
 2026-12-27,TikTok,51,shares,0.0
+2026-12-27,TikTok,51,unique_viewers,256.0
 2026-12-27,TikTok,51,views,304.0
+2026-12-27,TikTok,51,watched_full_pct,3.5
 2026-12-27,TikTok,52,comments,0.0
 2026-12-27,TikTok,52,likes,25.0
 2026-12-27,TikTok,52,saves,2.0
